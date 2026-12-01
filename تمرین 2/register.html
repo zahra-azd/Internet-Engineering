@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fa">
+
+<head>
+    <meta charset="UTF-8">
+    <title>ثبت نام دانشجوی جدید</title>
+</head>
+
+<body dir="rtl" bgcolor="#EAF2F8">
+
+    <center>
+
+        <h1>فرم ثبت نام دانشجوی جدید</h1>
+
+        <hr>
+
+        <h3>
+            <a href="index.html">صفحه اصلی</a> |
+            <a href="register.html">ثبت نام دانشجو</a> |
+            <a href="about.html">درباره ما</a>
+        </h3>
+
+        <hr>
+
+        <form action="#" method="post" enctype="multipart/form-data">
+
+            <table cellpadding="8">
+
+                <tr>
+                    <td>نام:</td>
+                    <td>
+                        <input type="text" name="name" required>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>نام خانوادگی:</td>
+                    <td>
+                        <input type="text" name="family" required>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>کد ملی:</td>
+                    <td>
+                        <input type="text" name="codemelli" maxlength="10" required>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>شماره تلفن:</td>
+                    <td>
+                        <input type="tel" name="phone" required>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>تاریخ تولد:</td>
+                    <td>
+                        <input type="date" name="birthdate" required>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>جنسیت:</td>
+                    <td>
+                        <input type="radio" name="gender" value="مرد"> مرد
+
+                        <input type="radio" name="gender" value="زن"> زن
+                    </td>
+                </tr>
+
+
+                <tr>
+                    <td>رشته های مورد نظر:</td>
+
+                    <td>
+                        <input type="checkbox" name="field[]" value="مهندسی کامپیوتر">
+                        مهندسی کامپیوتر
+                        <br><br>
+
+                        <input type="checkbox" name="field[]" value="مهندسی برق">
+                        مهندسی برق
+                        <br><br>
+
+                        <input type="checkbox" name="field[]" value="مهندسی عمران">
+                        مهندسی عمران
+                        <br><br>
+
+                        <input type="checkbox" name="field[]" value="حسابداری">
+                        حسابداری
+                        <br><br>
+
+                        <input type="checkbox" name="field[]" value="حقوق">
+                        حقوق
+                        <br><br>
+
+                        <input type="checkbox" name="field[]" value="مدیریت">
+                        مدیریت
+                    </td>
+                </tr>
+
+
+                <tr>
+                    <td>آپلود مدرک دیپلم:</td>
+                    <td>
+                        <input type="file" name="diploma">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td colspan="2" align="center">
+
+                        <input type="submit" value="ثبت نام">
+
+                        <input type="reset" value="پاک کردن فرم">
+
+                    </td>
+                </tr>
+
+            </table>
+
+        </form>
+
+        <hr>
+
+        <a href="index.html">بازگشت به صفحه اصلی</a>
+
+    </center>
+
+</body>
+
+</html>
